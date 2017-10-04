@@ -1,3 +1,12 @@
+### Creating Users
+Users can be created via CLI or web interface.
+
+```bash
+$ ovpm create user -u <username> -p <password>
+
+INFO[0000] user created: joe
+```
+
 ### Listing Users
 
 See the existing users on the system.
@@ -7,20 +16,44 @@ $ ovpm user list
 +---+-----------+--------------+--------------------------------+-----------+---------+
 | # | USERNAME  |      IP      |           CREATED AT           | VALID CRT | PUSH GW |
 +---+-----------+--------------+--------------------------------+-----------+---------+
-| 1 | mustafa * | 10.9.0.2/24  | Tue Sep 26 10:22:51 +0300 2017 | true      | false   |
-| 2 | acagman * | 10.9.0.3/24  | Tue Oct  3 17:03:42 +0300 2017 | true      | true    |
-| 3 | user      | 10.9.0.4/24  | Tue Oct  3 17:15:20 +0300 2017 | true      | true    |
-| 4 | joe       | 10.9.0.5/24  | Wed Oct  4 10:21:29 +0300 2017 | true      | true    |
+| 1 | joe       | 10.9.0.2/24  | Wed Oct  4 10:21:29 +0300 2017 | true      | true    |
 +---+-----------+--------------+--------------------------------+-----------+---------+
 ```
 
+### Updating Users
 
+Update an existing user.
 
-### Creating Users
-Users can be created via CLI or web interface.
+**Change Password**
 
 ```bash
-$ ovpm create user -u <username> -p <password>
+# set new password
+$ ovpm user update -u joe --password <new-password>
+```
 
-INFO[0000] user created: joe
+**Make Admin**
+```bash
+# make user admin
+$ ovpm user update -u joe --admin
+
+# make user normal user again
+$ ovpm user update -u joe --no-admin
+```
+
+**IP Address**
+```bash
+# set static ip to user
+$ ovpm user update -u joe --static 10.9.0.55
+
+# set it back to dynamic ip
+$ ovpm user update -u joe --no-static
+```
+
+**Push Gateway**
+```bash
+# push vpn server as the default gateway
+$ ovpm user update -u joe --gw
+
+# don't push vpn server as the default gateway
+$ ovpm user update -u joe --no-gw
 ```
