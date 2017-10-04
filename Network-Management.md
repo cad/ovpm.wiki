@@ -27,7 +27,7 @@ $ ovpm net def --name example3 --type ROUTE --cidr 8.8.8.8/32 --via 192.168.1.1
 INFO[0000] network created: asd (172.16.16.0/24)
 ```
 
-### Undefine Networks
+### Undefining Networks
 
 Networks undefined as follows;
 ```bash
