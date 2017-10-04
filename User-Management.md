@@ -1,4 +1,4 @@
-## Listing Users
+### Listing Users
 
 See the existing users on the system.
 ```bash
@@ -16,7 +16,7 @@ $ ovpm user list
 
 
 
-## Creating Users
+### Creating Users
 Users can be created via CLI or web interface.
 
 ```bash
