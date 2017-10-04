@@ -2,7 +2,7 @@
 Users can be created via CLI or web interface.
 
 ```bash
-$ ovpm create user -u <username> -p <password>
+$ ovpm user create -u <username> -p <password>
 
 INFO[0000] user created: joe
 ```
