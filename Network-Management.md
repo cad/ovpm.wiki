@@ -49,7 +49,7 @@ $ ovpm net list
 +---+----------+----------------------------+-----------+-------+--------------------------------+
 ```
 
-### Associate/Dissociate Users to Networks
+### Associating/Dissociating Users to/from Networks
 Users are associated/dissociated to the networks as follows;
 
 ```bash
